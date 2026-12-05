@@ -1,3 +1,6 @@
+#For the lessons here i use w3schools.com/python
+
+
 #python —version (to check if python is installed)
 #import sys
 #print(sys.version) : to check the version of the editor
@@ -8,12 +11,102 @@
 #to use tuple, we use ()
 #to check the data types we use print(type(variable_name))
 #to use uppercase for a varriable value, we use .upper() behind the value of the variable or .lower() to use lowercase for a variable value.
+#input() to let the user input value for the variable.
 
-
-
+#python syntax (),=,>,<,>=,<=
 
 #Python indentation
 if 5>2:
     print("Five is greater than two!")
 
 #if we dont use indentation at the print() statement, we will get an error message
+
+#python variables
+x = "hello"
+y = "world"
+# The x and y is the variables
+# The "hello" and "world" is the values of the variables
+
+# is use for comments
+
+#Statements
+#print("This is a statement")
+#output is This is a statement"
+#if we want to create multiple statements in one line we use ;
+#print("This");print("is");print("a");print("statement")
+
+
+#print without a new line
+print("hello", end=" ")
+print("world")
+
+#print numbers
+a = 10
+b = 20
+#print(a*b)
+#print(a+b)
+
+#Mixing texts and numbers
+print("Hello, I'm", a , "years old")
+
+#Multiline comments
+# can be use as a normal comment
+"""
+THis is
+a 
+comment
+"""
+
+#Variables
+a = 10          #This is an int
+b = "Hi"        #This is a string
+c = 10.1        #This is a float
+d = False       #This is a bool
+
+#print(type(a))     output = <int>
+#print(type(b))     output = <str>
+#print(type(c))     output = <float>
+#print(type(d))     output = <bool>
+
+#converting the types
+a = str(10)      #This is a string
+c = float(10)      #This is a float  output = 10.0 instead of 10
+
+#print(type(a))     output = <str>
+#print(type(c))     output = <float>
+
+
+#Single or Double quotes
+#"" and '' is the same
+
+
+#Case sensitive
+# a is different from A
+# so A will not overwrite a
+#a = "Dog"
+#A = "Cat"
+#print(A)  outpput = Cat
+
+#Rules of python variables
+#cannot start with a number  ex:                        2Hello = hello
+#cannot contain a space between the words               2 Hello = hello
+#canot contain - (subtract) between the word            2-Hello = hello
+
+
+#techniques to make a readable variable name
+#Camel Case: sanLyathC
+#Pascal case: SanLyathC
+#snake case: san_lyath_c
+
+#multiple values to multiple variables
+#,b,c = "html","css","javascript"
+#print(a)
+#print(b)
+#print(c)
+
+#One value to muliple variables
+#a = b = c = "html"
+#print(a)
+#print(b)
+#print(c)
+
