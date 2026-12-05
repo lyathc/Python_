@@ -7,6 +7,8 @@
 #git commit -m "message" (to write a note of what i have done)
 #ls to see the files in the directory
 #git log to see the history of the updated files
-#git push -u origin main (for the main it means the branch)
+#git push -u origin "branch name" (type the branch name)
 #git branch to see the branch list in the project
-
+#git checkout -b "branch name" (to create a new branch to switch)
+#git checkout to switch between the branches
+#git merge "branch name" (to merge the branch to the main branch)
