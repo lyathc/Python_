@@ -99,14 +99,19 @@ c = float(10)      #This is a float  output = 10.0 instead of 10
 #snake case: san_lyath_c
 
 #multiple values to multiple variables
-#,b,c = "html","css","javascript"
-#print(a)
-#print(b)
-#print(c)
+#a,b,c = "html","css","javascript"
+#print(a)   output = html
+#print(b)   output = css
+#print(c)   output = javascript
+
+
 
 #One value to muliple variables
 #a = b = c = "html"
-#print(a)
-#print(b)
-#print(c)
+#print(a)   output = html
+#print(b)   output = html
+#print(c)   output = html
+
+
+
 
