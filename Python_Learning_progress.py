@@ -156,10 +156,8 @@ hello()
 x = 1           #int
 xx = 1.1        #float
 
-
 print(type(x))
 print(type(xx))
-print(type(xxx))
 
 #Every number without decimal, even if its negative, its still an integer
 x = -10
