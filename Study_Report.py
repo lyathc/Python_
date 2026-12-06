@@ -13,5 +13,9 @@ Study progress for 05 December 2026
 - Single / Double quotes
 - Case sensitive variables
 - Variable cases
+- Assign multiple 
+- Output Variables
+- 
 
-
+print("hello", end=" ")
+print("world")

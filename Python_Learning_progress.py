@@ -134,6 +134,45 @@ c = 3
 def x3fun():
     global c
     c = 4
+    print("c is equals to", c)
 x3fun()
 
-print(c)
+#Setting the data types
+x = 35e3
+y = 12E4
+z = -87.7e100
+
+print(type(x))
+print(type(y))
+print(type(z))
+
+
+#Defining the functions
+def hello():
+    print("Hello, World")
+hello()
+
+#Python Numbers
+x = 1           #int
+xx = 1.1        #float
+xxx = 1j        #complex
+
+print(type(x))
+print(type(xx))
+print(type(xxx))
+
+#Every number without decimal, even if its negative, its still an integer
+x = -10
+y = 199282828
+
+print(type(x))
+print(type(y))
+
+
+#Every number containing one or more decimal is a float "Floating point number", or including e to indicate the power of 10.
+x = 94.283e3          
+y = -93874.844
+
+print(type(x))
+print(type(y))
+
