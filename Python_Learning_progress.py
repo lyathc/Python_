@@ -105,7 +105,6 @@ c = float(10)      #This is a float  output = 10.0 instead of 10
 #print(c)   output = javascript
 
 
-
 #One value to muliple variables
 #a = b = c = "html"
 #print(a)   output = html
@@ -113,5 +112,28 @@ c = float(10)      #This is a float  output = 10.0 instead of 10
 #print(c)   output = html
 
 
+#Global variables
+#type1:
+a = 1
+def xfunc():
+    print("a is equals to",a)
+xfunc()
 
+#type2
+b = 2
+def x2fun():
+    b = 3
+    print("B equals to",b)
+x2fun()
 
+print("B eqq to",b)
+
+#Global Keywords
+#type3
+c = 3
+def x3fun():
+    global c
+    c = 4
+x3fun()
+
+print(c)
