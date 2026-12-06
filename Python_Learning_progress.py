@@ -155,7 +155,7 @@ hello()
 #Python Numbers
 x = 1           #int
 xx = 1.1        #float
-xxx = 1j        #complex
+
 
 print(type(x))
 print(type(xx))
