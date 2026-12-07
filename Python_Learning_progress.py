@@ -174,3 +174,34 @@ y = -93874.844
 print(type(x))
 print(type(y))
 
+
+#check J back
+
+#Random Numbers
+import random
+print(random.randrange(1,100))
+
+"""
+Python Strings
+Multiline strings
+"""
+a = """
+This is a multiline
+string, yes 
+indeed. """
+
+print(a)
+
+
+#String arrays, The first letter count as 0
+a = "Banana"
+print(a[1])
+
+
+#looping through the strings
+for x in "banana":
+  print(x)
+
+#String length : len()
+a = "banana"
+print(len(a))
