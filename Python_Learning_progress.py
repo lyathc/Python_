@@ -205,3 +205,7 @@ for x in "banana":
 #String length : len()
 a = "banana"
 print(len(a))
+
+#Check string, if the string we about to find in the value of the variable are true, the result is true, if not False.
+txt = "The best things in life are !"
+print("free" in txt)
