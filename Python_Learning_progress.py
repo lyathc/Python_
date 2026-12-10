@@ -199,7 +199,7 @@ print(a[1])
 
 
 #looping through the strings
-for x in "banana":
+for x in "mango":
   print(x)
 
 #String length : len()
@@ -209,3 +209,16 @@ print(len(a))
 #Check string, if the string we about to find in the value of the variable are true, the result is true, if not False.
 a = "New year 2027 is coming"
 print("2027" in a)
+
+#if statement
+a = "i love python"
+if "python" in a:
+    print(a)
+
+
+### not sure yet
+#not statement
+txt = "i love html"
+print("html" not in txt)
+
+
