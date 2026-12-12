@@ -211,14 +211,21 @@ a = "New year 2027 is coming"
 print("2027" in a)
 
 #if statement
-a = "i love python"
-if "python" in a:
-    print(a)
+a = "apple pie"
+if "banana" in a:                       #if we input text that have in the "a", it will print("I love apple pie")
+    print("I love apple pie")
+else:                                    #if input text that dont have in the "a", it will print("I dont love apple pie")  
+    print("I dont love apple pie")
 
 
-### not sure yet
-#not statement
-txt = "i love html"
-print("html" not in txt)
+#Not statement
+c = "white cat"
+print("dog" not in c)           # if cat is in c, it will print false, 
+                                # if cat isn't in c, it will print true
 
+#if not statement
+p = "pineapple pizza"
+d = "dog"                     #if the value of d isn't in the p, it will print d is not in p          #example: d = "dog", it will print "dog is not in pineapple pizza"
+if d not in p:                      #if the value d is in p, it will print true,
+    print(d, "is not in",p)
 
