@@ -229,3 +229,9 @@ d = "dog"                     #if the value of d isn't in the p, it will print d
 if d not in p:                      #if the value d is in p, it will print true,
     print(d, "is not in",p)
 
+#slicing 
+b = "banana"        #Note: The first character has index 0. 
+print(b[0:3])       #Note: 
+
+c = "remoteoperator!"     #this will print moteop
+print(c[2:8])                               
