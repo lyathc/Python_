@@ -37,18 +37,16 @@ Bonus: Free large popcorn!
 # 4. Print the result
 
 
-#ans
-a = str(input("Movie name : "))
-b = int(input("Numbers of ticket : "))
-c = float(input("Ticket price (in USD) : "))
+# ans
+movie_name = str(input("Movie name : "))
+ticket_amount = int(input("Numbers of ticket : "))
+ticket_price = float(input("Ticket price (in USD) : "))
 
-total = b * c
+total = ticket_amount * ticket_price
 
-if b >= 4:
-    print("Your ticket to",a,"will be",total,"USD, and you also get a Free popcorn!")
+if ticket_amount >= 4:
+    print("Your ticket to", movie_name, "will be",
+          total, "USD, and you also get a Free popcorn!")
 else:
-    print("Your ticket to",a,"will be",total,"USD, but there is no Free popcorn.")
-
-
-
-
+    print("Your ticket to", movie_name, "will be",
+          total, "USD, but there is no Free popcorn.")

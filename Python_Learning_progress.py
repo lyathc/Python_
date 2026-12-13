@@ -214,7 +214,7 @@ print("2027" in a)
 a = "apple pie"
 if "banana" in a:                       #if we input text that have in the "a", it will print("I love apple pie")
     print("I love apple pie")
-else:                                    #if input text that dont have in the "a", it will print("I dont love apple pie")  
+else:                                   #if input text that dont have in the "a", it will print("I dont love apple pie")  
     print("I dont love apple pie")
 
 
@@ -225,13 +225,41 @@ print("dog" not in c)           # if cat is in c, it will print false,
 
 #if not statement
 p = "pineapple pizza"
-d = "dog"                     #if the value of d isn't in the p, it will print d is not in p          #example: d = "dog", it will print "dog is not in pineapple pizza"
-if d not in p:                      #if the value d is in p, it will print true,
+d = "dog"                       #if the value of d isn't in the p, it will print d is not in p          #example: d = "dog", it will print "dog is not in pineapple pizza"
+if d not in p:                  #if the value d is in p, it will print true,
     print(d, "is not in",p)
 
-#slicing 
+"""
+#Slicing 
 b = "banana"        #Note: The first character has index 0. 
-print(b[0:3])       #Note: 
+print(b[0:3])       #Note: 3 - 0 = 3 so we get ban
 
-c = "remoteoperator!"     #this will print moteop
-print(c[2:8])                               
+c = "remoteoperator!"     #8 - 2 = 6 this will print moteop 
+print(c[2:8])                        
+
+d = "pythons"
+print(d[3:5])
+
+e = "nothing"
+print(e[2:6])
+
+#Slicing from the start x[x:x]
+a = "razer"         #This will print "raz"
+print(a[:3])
+
+b = "geminineon"    #This will print "gemini"
+print(b[:6])
+
+
+#Slicing to the end
+a = "chatgpt"       #This will print "atgpt"
+print(a[2:])
+
+b = "claude code"    #This will print "e code"
+print(b[5:])
+
+
+#Negative indexing
+a = "hello,world"
+print(a[-5:-1])
+"""

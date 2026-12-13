@@ -25,20 +25,16 @@ CHALLENGE (SIMPLE): Coffee Shop Cup & Discount Check
 # 3. Print result
 
 
-#Ans
-a = str(input("What drink would you like to order? " ))
-b = float(input("Price per cup (in dollars): "))
-c = int(input("How many cups would you like?"))
+# Ans
+drink_name = str(input("What drink would you like to order? "))
+price_per_cup = float(input("Price per cup (in dollars): "))
+cup_amount = int(input("How many cups would you like?"))
 
-#subtotal = price per cup * cups
-subtotal = b * c
+# subtotal = price per cup * cups
+subtotal = price_per_cup * cup_amount
 
-if c >= 3:
-    d = subtotal - 2
-    print("So your",a, "is", d,"USD")
+if cup_amount >= 3:
+    discount = subtotal - 2
+    print("So your", drink_name, "is", discount, "USD")
 else:
-    print("So your",a, "is", subtotal,"USD")
-
-
-
-
+    print("So your", drink_name, "is", discount, "USD")

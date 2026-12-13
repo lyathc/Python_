@@ -55,33 +55,31 @@ Note: Large surface - consider buying 1 extra can.
 # 4. Print the summary
 
 
+# Ans
+wall_width = float(input("Wall width : "))
+wall_height = float(input("Wal height in meters : "))
+coats = int(input("Number of coats of paint :"))
+room_label = str(input("Room or wall label :"))
 
+wall_area = wall_width * wall_height
+total_area = wall_area * coats
 
-#Ans
-a = float(input("Wall width : "))
-b = float(input("Wal height in meters : "))
-c = int(input("Number of coats of paint :"))
-d = str(input("Room or wall label :"))
+# Assume 1 can covers 10.0 sqm = e
+cans_coverage = 10.0
 
-wall_area = a * b
-total_area = wall_area * c
-
-#Assume 1 can covers 10.0 sqm = e
-e = 10.0
-
-#Calculate cans needed (f)2
-f = total_area / e
+# Calculate cans needed (f)2
+cans_needed = total_area / cans_coverage
 
 if total_area >= 30.0:
     print("Large surface - consider buying 1 extra can.")
-else: 
+else:
     print("Standard surface coverage")
 
 
-print("So the total width is",a,"meters")
-print("The Height is",b,"meters")
-print("Total coats is ",c)
-print("The room label is",d)
-print("The wall area is", wall_area,"sqm")
+print("So the total width is", wall_width, "meters")
+print("The Height is", wall_height, "meters")
+print("Total coats is ", coats)
+print("The room label is", room_label)
+print("The wall area is", wall_area, "sqm")
 print("The total_area is", total_area, "sqm")
-print("The total cans needed is", f)
+print("The total cans needed is", cans_needed)
