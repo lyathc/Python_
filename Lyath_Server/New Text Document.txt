@@ -1,0 +1,11 @@
+Steps to login to my mac mini:
+1. Download tailscale on windows
+2. Connect it with the same account as the mac mini : ping lyath-server
+3. Make an SSH key on windows : ssh-keygen -t  
+4. Enter 3 times
+5. Then paste type $env:USERPROFILE\.ssh\id
+6. Then paste the SSH key 
+7. Then finally : ssh lyath@lyath-server
+
+Steps to host my HTML file:
+
