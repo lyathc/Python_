@@ -35,6 +35,6 @@ subtotal = price_per_cup * cup_amount
 
 if cup_amount >= 3:
     discount = subtotal - 2
-    print("So your", drink_name, "is", discount, "USD")
+    print("So your", cup_amount, "cup of", drink_name, "is", discount, "USD")
 else:
-    print("So your", drink_name, "is", discount, "USD")
+    print("So your", cup_amount, "cup of", drink_name, "is", subtotal, "USD")

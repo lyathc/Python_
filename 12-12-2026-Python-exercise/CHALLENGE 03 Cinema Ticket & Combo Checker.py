@@ -45,8 +45,8 @@ ticket_price = float(input("Ticket price (in USD) : "))
 total = ticket_amount * ticket_price
 
 if ticket_amount >= 4:
-    print("Your ticket to", movie_name, "will be",
+    print("Your", ticket_amount, "tickets to", movie_name, "will be",
           total, "USD, and you also get a Free popcorn!")
 else:
-    print("Your ticket to", movie_name, "will be",
+    print("Your", ticket_amount, "tickets to", movie_name, "will be",
           total, "USD, but there is no Free popcorn.")
