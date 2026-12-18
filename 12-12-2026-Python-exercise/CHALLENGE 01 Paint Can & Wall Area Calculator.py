@@ -59,7 +59,7 @@ Note: Large surface - consider buying 1 extra can.
 wall_width = float(input("Wall width : "))
 wall_height = float(input("Wal height in meters : "))
 coats = int(input("Number of coats of paint :"))
-room_label = str(input("Room or wall label :"))
+room_label = input("Room or wall label :")
 
 wall_area = wall_width * wall_height
 total_area = wall_area * coats

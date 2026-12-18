@@ -38,7 +38,7 @@ Bonus: Free large popcorn!
 
 
 # ans
-movie_name = str(input("Movie name : "))
+movie_name = input("Movie name : ")
 ticket_amount = int(input("Numbers of ticket : "))
 ticket_price = float(input("Ticket price (in USD) : "))
 

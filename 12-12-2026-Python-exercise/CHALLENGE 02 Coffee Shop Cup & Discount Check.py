@@ -26,7 +26,7 @@ CHALLENGE (SIMPLE): Coffee Shop Cup & Discount Check
 
 
 # Ans
-drink_name = str(input("What drink would you like to order? "))
+drink_name = input("What drink would you like to order? ")
 price_per_cup = float(input("Price per cup (in dollars): "))
 cup_amount = int(input("How many cups would you like?"))
 
