@@ -228,7 +228,6 @@ d = "pizza"
 if d not in p:                  #"pizza" is in p, so nothing will print.
     print(d, "is not in",p)     #This runs only when d is not in p.
 
-"""
 #Slicing 
 b = "banana"        #Note: The first character has index 0. 
 print(b[0:3])       #Note: 3 - 0 = 3 so we get ban
@@ -261,4 +260,23 @@ print(b[5:])
 #Negative indexing
 a = "hello,world"
 print(a[-5:-1])
-"""
+
+#Upper case
+a = "python"
+print(a.upper())
+
+#Lower case
+b = "java"
+print(b.lower())
+
+#Remove whitespaces
+c = "hello hello hello world"
+print(c.strip())
+
+#Replace strings
+d = "hello1"
+print(d.replace("1","5"))
+
+#Split strings
+a = "microsoft, word"
+print(a.split(","))
