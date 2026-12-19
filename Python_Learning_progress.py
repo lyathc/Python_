@@ -212,22 +212,21 @@ print("2027" in a)
 
 #if statement
 a = "apple pie"
-if "banana" in a:                       #if we input text that have in the "a", it will print("I love apple pie")
-    print("I love apple pie")
-else:                                   #if input text that dont have in the "a", it will print("I dont love apple pie")  
-    print("I dont love apple pie")
+if "banana" in a:                       #"banana" is not in "apple pie"
+    print("I love apple pie")           #This print if the condition is true.
+else:                                   
+    print("I dont love apple pie")      #This print when the condition is false.
 
 
 #Not statement
 c = "white cat"
-print("dog" not in c)           # if cat is in c, it will print false, 
-                                # if cat isn't in c, it will print true
+print("dog" not in c)          #This will print true, because "dog" is not in c
 
 #if not statement
 p = "pineapple pizza"
-d = "dog"                       #if the value of d isn't in the p, it will print d is not in p          #example: d = "dog", it will print "dog is not in pineapple pizza"
-if d not in p:                  #if the value d is in p, it will print true,
-    print(d, "is not in",p)
+d = "pizza"                       
+if d not in p:                  #"pizza" is in p, so nothing will print.
+    print(d, "is not in",p)     #This runs only when d is not in p.
 
 """
 #Slicing 
