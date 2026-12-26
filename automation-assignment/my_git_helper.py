@@ -17,6 +17,7 @@ elif branch_mode ==2:
 else:
     print("Error")
 
+
     if branch_name == "" or commit_message == "":
         print("Error: Branch name and commit message cannot be empty.")
     elif confirm == "y": 
