@@ -20,13 +20,57 @@
 # count = count + 1, you can do result = result + "*" (or result = result + letter).
 
 
+#Previous code
 word = input("Please type a word: ")
 vowels = "aeiou"
 result = word
 
-for x in word:
-    if x in vowels:
-        result = result.replace(x,"*")      #Every x in vowels will be replaced by *
+for vowel_letter in word:
+    if vowel_letter in vowels:
+        result = result.replace(vowel_letter,"*")      #Every vowel_letter in vowels will be replaced by *
 
 print(result)
-    
+
+"""
++ Results after running "Apple" for the previous code:
+- After trying to run "Apple" in the input, the output was "Appl*" instead of "*ppl*" because the letter "A" is not in the vowels string.
+
+"""
+
+"""
++ From my research i found 2 ways to fix this issue:
+*Option 1:*
+- Add .lower() to the input() function to make sure all output will be in lowercase and the vowels will be replaced correctly.
+- so word = input("Please type a word: ").lower()       (Example the user input: "ApPle")
+- But the output will be *pple*
+
+"""
+
+word = input("Please type a word: ").lower()
+vowels = "aeiou"
+result = word
+
+for vowel_letter in word:
+    if vowel_letter in vowels:
+        result = result.replace(vowel_letter,"*")      #Every vowel_letter in vowels will be replaced by *
+
+print(result)
+
+"""
+*Option 2:*
+- Using the if statement, add .lower() to even the input from variable "word" is not a vowel, it will still be shown in uppercase if the user typed it in uppercase.  
+- so if we put .lower() behind the variable vowel_letter, every input we type that isn't a vowel will be shown in exactly what the user type if the user typed it in uppercase.
+- so if the user input "ApPle"
+- the output will be "*pPl*"
+
+"""
+
+word = input("Please type a word: ")
+vowels = "aeiou"
+result = word
+
+for vowel_letter in word:
+    if vowel_letter.lower() in vowels:
+        result = result.replace(vowel_letter,"*")      #Every vowel_letter in vowels will be replaced by *
+
+print(result)
