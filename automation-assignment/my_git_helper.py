@@ -8,11 +8,11 @@ subprocess.run(["git","status", "-s"])
 branch_mode = input("1 = Existing branch, 2 = New branch : ")
 branch_name = input("branch name : ")
 commit_message = input("Commit message : ")
-confirm = input("Are you willing to proceed? (y/n)").lower()
+confirm = input("Are you willing to proceed? (y/n): ").lower()
 
 if branch_mode == 1:
     subprocess.run(["git","checkout", branch_name])
-else branch_mode == 2:
+else: 
     subprocess.run(["git","checkout","-b", branch_name])
 
 if branch_name == "" or commit_message == "":
