@@ -17,15 +17,14 @@
 # My pin is ####
 
 word = input("Type a message: ")
-num = "0123456789"
+digit = "0123456789"
 result = word
 
-for i in word:                          
-    if i in num:
-        result = result.replace(i,"#")           # "#" will replace every "i" found in num.   
+for input_char in word:                          
+    if input_char in digit:
+        result = result.replace(input_char,"#")           # "#" will replace every "input_char" found in digit.   
 
 print(result)
-
 
 
 
