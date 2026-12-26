@@ -20,4 +20,5 @@ M = Modified (edited an existing file)
 A = Added (staged for commit)
 D = Deleted
 """
+#git push origin --delete (branch-name)    (  delete branch github)
 
