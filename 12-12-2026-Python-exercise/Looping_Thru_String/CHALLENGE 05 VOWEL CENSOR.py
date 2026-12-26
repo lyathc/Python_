@@ -19,7 +19,7 @@
 # Hint: Adding to a string works just like adding to count—instead of
 # count = count + 1, you can do result = result + "*" (or result = result + letter).
 
-
+"""
 #Previous code
 word = input("Please type a word: ")
 vowels = "aeiou"
@@ -30,6 +30,7 @@ for vowel_letter in word:
         result = result.replace(vowel_letter,"*")      #Every vowel_letter in vowels will be replaced by *
 
 print(result)
+"""
 
 """
 + Results after running "Apple" for the previous code:
@@ -42,9 +43,7 @@ print(result)
 *Option 1:*
 - Add .lower() to the input() function to make sure all output will be in lowercase and the vowels will be replaced correctly.
 - so word = input("Please type a word: ").lower()       (Example the user input: "ApPle")
-- But the output will be *pple*
-
-"""
+- But the output will be *ppl*
 
 word = input("Please type a word: ").lower()
 vowels = "aeiou"
@@ -55,6 +54,7 @@ for vowel_letter in word:
         result = result.replace(vowel_letter,"*")      #Every vowel_letter in vowels will be replaced by *
 
 print(result)
+"""
 
 """
 *Option 2:*

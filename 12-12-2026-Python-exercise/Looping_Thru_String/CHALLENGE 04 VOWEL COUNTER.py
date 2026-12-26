@@ -14,12 +14,12 @@
 
 #Answer
 
-word = input("Type a word: ").lower()
+word = input("Type a word: ")
 vowels = "aeiou"
 count = 0 
 
-for x in word:                     #x is just a temporary nickname. so if x is in the input() of word
-    if x in vowels:                #This check the letter in the x with the vowels
+for current_letter in word:                     #current_letter is just a temporary nickname. so if current_letter is in the input() of word
+    if current_letter.lower() in vowels:                #This check the letter in the current_letter with the vowels
         count = count + 1               
 
 print("I found", count, "vowels in", word)
