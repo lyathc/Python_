@@ -15,12 +15,12 @@ if branch_mode == 1:
     if branch_name == "" or commit_message == "":
         print("Error: Branch name and commit message cannot be empty.")
     elif confirm == "y": 
-        print("Starting git push to",branch_mode)
+        print("Starting git push to",branch_name)
         subprocess.run(["git","checkout", branch_name])
         subprocess.run(["git","add", "."])
         subprocess.run(["git","commit","-m",commit_message])
-        subprocess.run(["git","push","-u","origin", branch_mode])
-        print("Pushed to", branch_mode)
+        subprocess.run(["git","push","-u","origin", branch_name])
+        print("Pushed to", branch_name)
     else:
         print("Cancelled")
 elif branch_mode == 2:
@@ -30,12 +30,12 @@ elif branch_mode == 2:
     if branch_name == "" or commit_message == "":
         print("Error: Branch name and commit message cannot be empty.")
     elif confirm == "y": 
-        print("Starting git push to",branch_mode)
+        print("Starting git push to",branch_name)
         subprocess.run(["git","checkout", branch_name])
         subprocess.run(["git","add", "."])
         subprocess.run(["git","commit","-m",commit_message])
-        subprocess.run(["git","push","-u","origin", branch_mode])
-        print("Pushed to", branch_mode)
+        subprocess.run(["git","push","-u","origin", branch_name])
+        print("Pushed to", branch_name)
     else:
         print("Cancelled")
 else:
