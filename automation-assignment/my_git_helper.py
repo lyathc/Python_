@@ -11,11 +11,11 @@ confirm = input("Are you willing to proceed? (y/n)").lower()
 
 
 if branch_name == "" or commit_message == "":
-    print("Erroree")
+    print("Error: Branch name and commit message cannot be empty.")
 elif confirm == "y": 
     print("Starting git push to",branch_name)
+    subprocess.run(["git","checkout","-b", branch_name])
     subprocess.run(["git","add", "."])
-    subprocess.run(["git","checkout", branch_name])
     subprocess.run(["git","commit","-m",commit_message])
     subprocess.run(["git","push","-u","origin", branch_name])
     print("Pushed to", branch_name)

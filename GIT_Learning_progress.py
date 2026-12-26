@@ -12,3 +12,12 @@
 #git checkout -b "branch name" (to create a new branch to switch)
 #git checkout to switch between the branches
 #git merge "branch name" (to merge the branch to the main branch)
+
+"""
+git status -s 
+?? = Brand new file (not track by git yet)
+M = Modified (edited an existing file)
+A = Added (staged for commit)
+D = Deleted
+"""
+

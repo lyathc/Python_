@@ -17,5 +17,3 @@ Study progress for 05 December 2026
 - Output Variables
 - 
 
-print("hello", end=" ")
-print("world")
