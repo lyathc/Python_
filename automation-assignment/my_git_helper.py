@@ -12,8 +12,10 @@ confirm = input("Are you willing to proceed? (y/n): ").lower()
 
 if branch_mode == 1:
     subprocess.run(["git","checkout", branch_name])
-else: 
+elif branch_mode ==2: 
     subprocess.run(["git","checkout","-b", branch_name])
+else:
+    print("Error")
 
     if branch_name == "" or commit_message == "":
         print("Error: Branch name and commit message cannot be empty.")
