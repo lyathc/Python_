@@ -31,7 +31,7 @@ elif branch_mode == 2:
         print("Error: Branch name and commit message cannot be empty.")
     elif confirm == "y": 
         print("Starting git push to",branch_name)
-        subprocess.run(["git","checkout", branch_name])
+        subprocess.run(["git","checkout","-b", branch_name])
         subprocess.run(["git","add", "."])
         subprocess.run(["git","commit","-m",commit_message])
         subprocess.run(["git","push","-u","origin", branch_name])
