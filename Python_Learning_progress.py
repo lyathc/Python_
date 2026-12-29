@@ -316,3 +316,15 @@ age = 28
 txt = f"my name is John, I am {age}"   
 
 print(txt)
+
+#Add a placeholder for the price variable:
+price = 59
+txt = f"The price is {price} dollars"
+txt2 = f"The price is {price:.2f} dollars"      #.2f is 2 decimals
+print(txt)
+print(txt2)
+
+#Math in the placeholder
+txt = f"The price is {5 * 5} dollars"
+print(txt)
+
