@@ -280,3 +280,39 @@ print(d.replace("1","5"))
 #Split strings
 a = "microsoft, word"
 print(a.split(","))
+
+#String Concatenation
+#To concatenate, or combine, two strings you can use the + operator.
+
+
+#Merge variable a with b into c
+a = "hello"
+b = "world"
+c = a + b   
+
+print(c)    #output = helloworld
+
+
+#Add space between the a and b, we use " "
+a = "hello"
+b = "world"
+c = a + " " + b         #" " = space , "" = no space
+
+print(c)    #output = hello world
+
+
+#Python format strings
+
+#string format
+age = str(28)
+txt = "My name is John, I am " + age
+
+print(txt)
+#We cannot combine string + int, we need to convert the int into a string using str() function.
+#Now learning about Format string (F-strings)
+
+#F-strings
+age = 28
+txt = f"my name is John, I am {age}"   
+
+print(txt)
