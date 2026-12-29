@@ -1,9 +1,3 @@
-item = "coffee"
-qty = 3
-price = 4.5
-name = "  alex  "
-salary = 2500.5
-
-print(f"You ordered {qty} {item}.")
-print(f"Your total of {qty} {item} would be ${qty * price}.")
-print(f"{name} earns {salary} per month.")
+tax_amount = laptop * tax
+total = laptop + tax_amount
+print(f"Final price: ${total:,.2f}")
