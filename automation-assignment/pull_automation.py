@@ -10,6 +10,7 @@ if mode == "y":
         print("Branch name empty, run again!")
     else:
         subprocess.run(["git","pull", "origin", branch_name], cwd = local_path)         #cwd = repo path
+else:     
     print("Cancelled")
 
 
